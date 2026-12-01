@@ -1,0 +1,15 @@
+HTTrack3.52-0 launched on Tue, 01 Dec 2026 08:19:29 at https://digital.fidelity.com/prgw/digital/signin/retail +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "en, *" https://digital.fidelity.com/prgw/digital/signin/retail -O1 "C:\My Web Sites\Fidelity clone" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+08:20:07	Error: 	"Forbidden" (403) at link https://digital.fidelity.com/prgw/digital/signin/`; see: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md (from https://digital.fidelity.com/prgw/digital/signin/chunk-5J3Q4VX6.js)
+08:20:07	Error: 	"Forbidden" (403) at link https://digital.fidelity.com/prgw/digital/signin/M10.3 12 .35 2.05a1.2 1.2 0 1 1 1.7-1.7L12 10.3 21.95.35a1.2 1.2 0 1 1 1.7 1.7L13.7 12l9.95 9.95a1.2 1.2 0 1 1-1.7 1.7L12 13.7l-9.95 9.95a1.2 1.2 0 1 1-1.7-1.7z (from https://digital.fidelity.com/prgw/digital/signin/chunk-5J3Q4VX6.js)
+08:20:08	Error: 	"Not Found" (404) at link https://digital.fidelity.com/launcher.js (from https://digital.fidelity.com/prgw/digital/signin/chunk-5J3Q4VX6.js)
+
+HTTrack Website Copier/3.52-0 mirror complete in 39 seconds : 44 links scanned, 40 files written (11159980 bytes overall) [3430256 bytes received at 87955 bytes/sec], 10308066 bytes transferred using HTTP compression in 22 files, ratio 24%, 6.2 requests per connection
+(3 errors, 0 warnings, 0 messages)
+(Some links above the start directory were not mirrored. Pass -B (--can-go-up-and-down) to mirror them.)
